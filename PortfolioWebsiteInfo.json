@@ -1,0 +1,16 @@
+{
+ "title": "TrueNas Server",
+ "description": "A TrueNAS Scale server, where I run open source software.",
+ "language": [""],
+ "liveDemo": "",
+ "images": [
+   "https://res.cloudinary.com/dmj4ggkjq/image/upload/v1787113010/TureNAS-img-1_nvacim.jpg",
+   "https://res.cloudinary.com/dmj4ggkjq/image/upload/v1787113013/TureNAS-img-2_cf6jiz.jpg",
+   "https://res.cloudinary.com/dmj4ggkjq/image/upload/v1787113018/TureNAS-img-3_phcqtn.jpg"
+ ],
+ "videoDemo": "",
+ "Priority": 1,
+ "type": "Solo",
+ "version": "Prod",
+ "Visibilty": true
+}
