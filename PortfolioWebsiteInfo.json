@@ -1,16 +1,36 @@
 {
- "title": "TrueNas Server",
- "description": "A TrueNAS Scale server, where I run open source software.",
- "language": [""],
- "liveDemo": "",
- "images": [
-   "https://res.cloudinary.com/dmj4ggkjq/image/upload/v1787113010/TureNAS-img-1_nvacim.jpg",
-   "https://res.cloudinary.com/dmj4ggkjq/image/upload/v1787113013/TureNAS-img-2_cf6jiz.jpg",
-   "https://res.cloudinary.com/dmj4ggkjq/image/upload/v1787113018/TureNAS-img-3_phcqtn.jpg"
- ],
- "videoDemo": "",
- "Priority": 1,
- "type": "Solo",
- "version": "Prod",
- "Visibilty": true
+  "title": "TrueNAS Server",
+  "description": "A high-performance dedicated network-attached storage (NAS) server built on TrueNAS SCALE and custom hardware, providing enterprise-grade OpenZFS storage pools, automated data replication, high-throughput SMB/NFS network sharing, and containerized self-hosted services.",
+  "techStack": {
+    "Frontend": [],
+    "Backend": [
+      "TrueNAS SCALE"
+    ],
+    "AI": [],
+    "DevSecOps": [
+      "Docker"
+    ],
+    "Test Automation": [
+      "Automated Alerts"
+    ]
+  },
+  "liveDemo": "",
+  "images": [
+    "https://res.cloudinary.com/dmj4ggkjq/image/upload/v1787113010/TureNAS-img-1_nvacim.jpg",
+    "https://res.cloudinary.com/dmj4ggkjq/image/upload/v1787113013/TureNAS-img-2_cf6jiz.jpg",
+    "https://res.cloudinary.com/dmj4ggkjq/image/upload/v1787113018/TureNAS-img-3_phcqtn.jpg"
+  ],
+  "videoDemo": "",
+  "Priority": 1,
+  "category": "Server",
+  "type": "Solo",
+  "version": "Prod",
+  "versionNumber": "1.0.0",
+  "Highlights": [
+    "Custom bare-metal hardware architecture assembled in a Cooler Master HAF XB EVO chassis featuring hot-swappable drive bays",
+    "Enterprise-grade storage resiliency with OpenZFS mirrored pools, automated snapshot lifecycles, and scheduled ZFS scrub tasks to ensure data integrity against bit rot",
+    "High-throughput local network file sharing and access control configured with Samba (SMB) and NFS for multi-client backups and media streaming",
+    "Self-hosted container runtime utilizing TrueNAS SCALE app ecosystem and Docker for automated cloud sync and internal home infrastructure services"
+  ],
+  "Visibilty": true
 }
