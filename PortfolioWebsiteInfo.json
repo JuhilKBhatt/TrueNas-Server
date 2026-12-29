@@ -6,10 +6,13 @@
     "Backend": [
       "TrueNAS SCALE"
     ],
-    "AI": [],
+    "AI": [
+      "litellm",
+      "LlamaServer"
+    ],
     "DevSecOps": [
-      "Docker"
-      "Arr Stack"
+      "Docker",
+      "ArrStack"
     ],
     "Test Automation": [
       "Automated Alerts"
